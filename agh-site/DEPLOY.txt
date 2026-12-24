@@ -1,0 +1,8 @@
+AGH Heat Exchanger - static site (deploy with Firebase Hosting)
+
+1) npm i -g firebase-tools
+2) firebase login            (use the Google account that will own the site)
+3) firebase projects:create agh-heat-exchanger-site   (or create it in console.firebase.google.com)
+4) in this folder:  firebase use --add   -> pick the project
+5) firebase deploy --only hosting
+6) Console > Hosting > Add custom domain > aghheatexchanger.com
