@@ -6,6 +6,7 @@ import {
   Brain, MessageCircle, TrendingUp, Globe, Code2, Cloud,
   CheckCircle2, ChevronDown, Phone,
   BadgeCheck, Users, Zap, Headphones, Award, Handshake, Shield,
+  Stethoscope, CreditCard, GraduationCap,
 } from 'lucide-react';
 
 /* ── Design tokens (matches homepage) ── */
@@ -42,6 +43,54 @@ function SectionLabel({ text }: { text: string }) {
    DATA
 ══════════════════════════════════════════ */
 const services = [
+  {
+    icon: Users,
+    title: 'HRMS',
+    tagline: 'All-in-one HR & payroll platform',
+    desc: 'Manage your entire workforce — employee records, attendance, leaves, payroll, and performance — in one cloud platform with automated payslips and compliance-ready reports.',
+    benefits: [
+      'Attendance, shifts & leave management',
+      'Automated payroll & payslips',
+      'PF / ESI / TDS compliance reports',
+      'Employee self-service portal',
+    ],
+  },
+  {
+    icon: Stethoscope,
+    title: 'Hospital SaaS',
+    tagline: 'Hospital & clinic management system',
+    desc: 'A complete cloud platform for hospitals and clinics — OPD/IPD, appointments, electronic medical records, pharmacy, lab, and billing, all in one secure system.',
+    benefits: [
+      'Patient registration & EMR',
+      'OPD / IPD & appointment scheduling',
+      'Pharmacy, lab & inventory modules',
+      'Billing & insurance claim handling',
+    ],
+  },
+  {
+    icon: CreditCard,
+    title: 'Billing Software',
+    tagline: 'GST billing & invoicing made simple',
+    desc: 'Create GST-compliant invoices, manage inventory, track payments, and generate financial reports — built for shops, distributors, and growing businesses.',
+    benefits: [
+      'GST invoices & e-invoicing',
+      'Inventory & stock management',
+      'Payments & receivables tracking',
+      'GST & financial reports',
+    ],
+  },
+  {
+    icon: GraduationCap,
+    title: 'LMS',
+    tagline: 'Learning management system',
+    desc: 'Deliver online courses, run live classes and assessments, track learner progress, and issue certificates — for institutes, academies, and corporate training teams.',
+    benefits: [
+      'Course & content management',
+      'Live classes & recorded lessons',
+      'Quizzes, assignments & analytics',
+      'Auto certificates on completion',
+    ],
+  },
   {
     icon: Brain,
     title: 'AI Customer Support',
