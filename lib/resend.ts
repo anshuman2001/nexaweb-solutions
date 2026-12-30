@@ -1,6 +1,22 @@
 import { Resend } from 'resend';
 
-export const resend = new Resend(process.env.RESEND_API_KEY);
+// Lazily create the Resend client so `new Resend()` is never called at build
+// time (when RESEND_API_KEY may be absent). Built on first actual use.
+let _resend: Resend | null = null;
+function getResend(): Resend {
+  if (!_resend) {
+    _resend = new Resend(process.env.RESEND_API_KEY);
+  }
+  return _resend;
+}
+
+export const resend = new Proxy({} as Resend, {
+  get(_target, prop) {
+    const client = getResend();
+    const value = (client as unknown as Record<string | symbol, unknown>)[prop];
+    return typeof value === 'function' ? (value as (...args: unknown[]) => unknown).bind(client) : value;
+  },
+});
 
 // Sender uses the verified digiagentix.com domain so emails can be delivered
 // to any recipient. Override with RESEND_FROM_EMAIL in Vercel if needed.
