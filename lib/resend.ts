@@ -2,9 +2,9 @@ import { Resend } from 'resend';
 
 export const resend = new Resend(process.env.RESEND_API_KEY);
 
-// Set RESEND_FROM_EMAIL in Vercel (e.g. "DigiAgentix <noreply@digiagentix.com>")
-// once your domain is verified in Resend. Falls back to Resend's test sender.
-export const FROM_EMAIL = process.env.RESEND_FROM_EMAIL || 'DigiAgentix <onboarding@resend.dev>';
+// Sender uses the verified digiagentix.com domain so emails can be delivered
+// to any recipient. Override with RESEND_FROM_EMAIL in Vercel if needed.
+export const FROM_EMAIL = process.env.RESEND_FROM_EMAIL || 'DigiAgentix <noreply@digiagentix.com>';
 export const OWNER_EMAIL = process.env.RESEND_OWNER_EMAIL || 'info.digiagentix@gmail.com';
 
 export async function sendContactNotification(data: {
