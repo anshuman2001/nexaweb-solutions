@@ -186,7 +186,7 @@ export default function VerifyPage() {
                 <p style={{ color: MUTED, fontSize: 14, lineHeight: 1.6 }}>{error}</p>
               </div>
               <div style={{ marginTop: 8, padding: '10px 20px', borderRadius: 8, background: '#fef2f2', border: '1px solid #fecaca' }}>
-                <p style={{ fontSize: 12, color: '#dc2626', fontWeight: 500 }}>If you believe this is an error, contact <strong>info@digiagentix.com</strong></p>
+                <p style={{ fontSize: 12, color: '#dc2626', fontWeight: 500 }}>If you believe this is an error, contact <strong>info.digiagentix@gmail.com</strong></p>
               </div>
             </div>
           </div>
@@ -288,7 +288,7 @@ export default function VerifyPage() {
                 <p style={{ fontSize: 13, color: SLATE, lineHeight: 1.7 }}>
                   This verification is fetched live from the <strong style={{ color: '#0f172a' }}>DigiAgentix</strong> certificate database.
                   For any queries or disputes, contact{' '}
-                  <a href="mailto:info@digiagentix.com" style={{ color: BLUE, fontWeight: 600, textDecoration: 'none' }}>info@digiagentix.com</a>{' '}
+                  <a href="mailto:info.digiagentix@gmail.com" style={{ color: BLUE, fontWeight: 600, textDecoration: 'none' }}>info.digiagentix@gmail.com</a>{' '}
                   with the Certificate ID.
                 </p>
               </div>

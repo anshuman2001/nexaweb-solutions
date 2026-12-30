@@ -526,7 +526,7 @@ export default function AICallingAgentPage() {
               <a href="/contact" target="_blank" rel="noopener noreferrer" className="px-8 py-4 rounded-xl font-bold text-black text-base" style={{ background: 'linear-gradient(135deg,#00ff88,#00cc6a)', boxShadow: '0 0 30px rgba(0,255,136,0.3)' }}>
                 📞 Book Free Demo
               </a>
-              <a href="mailto:info@digiagentix.com?subject=AI Calling Agent Demo Request" className="px-8 py-4 rounded-xl font-semibold text-white text-base" style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.15)' }}>
+              <a href="mailto:info.digiagentix@gmail.com?subject=AI Calling Agent Demo Request" className="px-8 py-4 rounded-xl font-semibold text-white text-base" style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.15)' }}>
                 ✉️ Email Us
               </a>
             </div>
@@ -549,7 +549,7 @@ export default function AICallingAgentPage() {
             </div>
             <span className="font-bold text-white text-sm">DigiAgentix</span>
           </Link>
-          <p className="text-xs text-gray-500 text-center">© 2026 DigiAgentix. AI Calling Agent | info@digiagentix.com</p>
+          <p className="text-xs text-gray-500 text-center">© 2026 DigiAgentix. AI Calling Agent | info.digiagentix@gmail.com</p>
           <div className="flex gap-4 text-xs text-gray-500">
             <Link href="/privacy" className="hover:text-gray-300">Privacy</Link>
             <Link href="/terms" className="hover:text-gray-300">Terms</Link>

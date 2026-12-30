@@ -197,7 +197,7 @@ export default function ColdEmailAgent() {
     } catch {}
     return {
       senderName: 'Anshuman — DigiAgentix',
-      senderEmail: 'info@digiagentix.com',
+      senderEmail: 'info.digiagentix@gmail.com',
       subject: "Quick question about {business}'s online presence",
       fuSubject: 'Following up — {business}',
       delaySeconds: 5,
@@ -773,7 +773,7 @@ export default function ColdEmailAgent() {
                 <h3 className="font-bold text-white text-lg mb-4 flex items-center gap-2"><Send className="w-5 h-5" style={{ color: '#10b981' }} />Launch Email Campaign</h3>
                 <div className="grid sm:grid-cols-2 gap-4 mb-5">
                   {[
-                    { label: 'From Email', key: 'senderEmail', type: 'email', placeholder: 'info@digiagentix.com' },
+                    { label: 'From Email', key: 'senderEmail', type: 'email', placeholder: 'info.digiagentix@gmail.com' },
                     { label: 'Subject Line ({business} = auto-replaced)', key: 'subject', type: 'text', placeholder: "Quick question about {business}'s website" },
                     { label: 'Delay Between Emails (seconds)', key: 'delaySeconds', type: 'number', placeholder: '5' },
                     { label: 'SendGrid API Key', key: 'sendgridKey', type: 'password', placeholder: 'SG.xxxxxxxx' },

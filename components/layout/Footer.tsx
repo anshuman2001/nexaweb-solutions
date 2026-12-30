@@ -125,10 +125,10 @@ export default function Footer() {
             </div>
 
             <div className="space-y-3 mb-6">
-              <a href="mailto:info@digiagentix.com"
+              <a href="mailto:info.digiagentix@gmail.com"
                 className="flex items-center gap-2.5 text-sm text-gray-400 hover:text-blue-400 transition-colors">
                 <Mail className="w-4 h-4" />
-                info@digiagentix.com
+                info.digiagentix@gmail.com
               </a>
               <div className="flex items-center gap-2.5 text-sm text-gray-400">
                 <MapPin className="w-4 h-4" />

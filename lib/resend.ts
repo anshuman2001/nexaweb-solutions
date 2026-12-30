@@ -3,7 +3,7 @@ import { Resend } from 'resend';
 export const resend = new Resend(process.env.RESEND_API_KEY);
 
 export const FROM_EMAIL = 'DigiAgentix <onboarding@resend.dev>';
-export const OWNER_EMAIL = 'info.nexawebsolution@gmail.com';
+export const OWNER_EMAIL = 'info.digiagentix@gmail.com';
 
 export async function sendContactNotification(data: {
   name: string;
@@ -44,7 +44,7 @@ export async function sendContactNotification(data: {
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #07090f; color: #fff; padding: 32px; border-radius: 12px;">
           <h2 style="color: #2563eb; margin-bottom: 16px;">Thank you, ${data.name}! 🙏</h2>
           <p style="color: #d1d5db; line-height: 1.6;">We've received your inquiry and will get back to you within <strong style="color: #10b981;">2 hours</strong>.</p>
-          <p style="color: #d1d5db; line-height: 1.6;">In the meantime, feel free to email us at <a href="mailto:info.nexawebsolution@gmail.com" style="color: #10b981;">info.nexawebsolution@gmail.com</a> for faster response.</p>
+          <p style="color: #d1d5db; line-height: 1.6;">In the meantime, feel free to email us at <a href="mailto:info.digiagentix@gmail.com" style="color: #10b981;">info.digiagentix@gmail.com</a> for faster response.</p>
           <div style="margin-top: 24px; padding: 20px; background: #0c0f1a; border-radius: 8px; text-align: center;">
             <p style="color: #9ca3af; margin-bottom: 12px;">Your inquiry details:</p>
             <p style="color: #fff; font-weight: bold;">${data.service || 'General Inquiry'}</p>

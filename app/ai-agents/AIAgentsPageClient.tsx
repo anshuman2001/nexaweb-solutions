@@ -241,7 +241,7 @@ export default function AIAgentsPageClient() {
                     Get a Demo
                   </a>
                   <a
-                    href={`mailto:info.nexawebsolution@gmail.com?subject=Inquiry: ${selectedAgent.name}`}
+                    href={`mailto:info.digiagentix@gmail.com?subject=Inquiry: ${selectedAgent.name}`}
                     className="flex-1 text-center py-3 rounded-xl border border-border-subtle text-white font-semibold hover:border-accent-blue/50 transition-all"
                   >
                     Email Us

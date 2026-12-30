@@ -83,7 +83,7 @@ export default function ContactPageClient() {
               <h2 style={{ fontSize: 18, fontWeight: 700, color: '#0f172a', marginBottom: 20 }}>Get In Touch</h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
                 {[
-                  { icon: Mail, label: 'Email', value: 'info@digiagentix.com', href: 'mailto:info@digiagentix.com' },
+                  { icon: Mail, label: 'Email', value: 'info.digiagentix@gmail.com', href: 'mailto:info.digiagentix@gmail.com' },
                   { icon: MapPin, label: 'Location', value: 'Noida, UP, India', href: '#' },
                   { icon: Clock, label: 'Working Hours', value: 'Mon-Sat, 9AM - 8PM IST', href: '#' },
                 ].map(({ icon: Icon, label, value, href }) => (
