@@ -8,6 +8,7 @@ import {
   Home, CalendarCheck, GraduationCap, Mail, Award,
   CheckCircle2, ArrowRight, Phone, MessageCircle,
   BadgeCheck, Users, Package, Layers, Zap, Headphones,
+  Stethoscope, CreditCard,
 } from 'lucide-react';
 
 /* ── Design tokens (matches Solutions / Homepage) ── */
@@ -64,6 +65,98 @@ interface Product {
 }
 
 const products: Product[] = [
+  {
+    id: 'hrms',
+    href: '/contact',
+    external: false,
+    badge: 'Featured',
+    icon: Users,
+    name: 'DigiAgentix HRMS',
+    tagline: 'All-in-One HR & Payroll Management',
+    description: 'Manage your entire workforce in one platform — employee records, attendance, leaves, payroll, and performance — with automated payslips and compliance-ready reports.',
+    features: [
+      'Employee database & digital onboarding',
+      'Attendance, shifts & leave management',
+      'Automated payroll & payslip generation',
+      'PF / ESI / TDS compliance reports',
+      'Performance reviews & appraisals',
+      'Self-service portal for employees',
+    ],
+    cta: 'Schedule Demo',
+    category: 'HR & Workforce',
+    filterKey: 'HR',
+    price: 'Contact for Pricing',
+    priceType: 'contact',
+  },
+  {
+    id: 'hospital-saas',
+    href: '/contact',
+    external: false,
+    badge: 'Enterprise',
+    icon: Stethoscope,
+    name: 'DigiAgentix Hospital SaaS',
+    tagline: 'Hospital & Clinic Management System',
+    description: 'A complete cloud-based platform for hospitals and clinics — OPD/IPD, appointments, electronic medical records, pharmacy, lab, and billing, all in one secure system.',
+    features: [
+      'Patient registration & EMR',
+      'OPD / IPD & appointment scheduling',
+      'Pharmacy & inventory management',
+      'Billing & insurance claim handling',
+      'Lab & diagnostics reporting',
+      'Doctor, staff & role management',
+    ],
+    cta: 'Schedule Demo',
+    category: 'Healthcare',
+    filterKey: 'Healthcare',
+    price: 'Contact for Pricing',
+    priceType: 'contact',
+  },
+  {
+    id: 'billing-software',
+    href: '/contact',
+    external: false,
+    badge: 'Popular',
+    icon: CreditCard,
+    name: 'DigiAgentix Billing Software',
+    tagline: 'GST Billing & Invoicing Software',
+    description: 'Create GST-compliant invoices, manage inventory, track payments, and generate financial reports — built for shops, distributors, and growing businesses.',
+    features: [
+      'GST invoices & e-invoicing',
+      'Inventory & stock management',
+      'Payments & receivables tracking',
+      'Multi-branch & multi-user access',
+      'GST & financial reports',
+      'Barcode & thermal printer support',
+    ],
+    cta: 'Schedule Demo',
+    category: 'Finance & Billing',
+    filterKey: 'Finance',
+    price: 'Contact for Pricing',
+    priceType: 'contact',
+  },
+  {
+    id: 'lms',
+    href: '/contact',
+    external: false,
+    badge: 'Recommended',
+    icon: GraduationCap,
+    name: 'DigiAgentix LMS',
+    tagline: 'Learning Management System',
+    description: 'Deliver online courses, run live classes and assessments, track learner progress, and issue certificates — for institutes, academies, and corporate training teams.',
+    features: [
+      'Course & content management',
+      'Live classes & recorded lessons',
+      'Quizzes, assignments & assessments',
+      'Progress tracking & analytics',
+      'Auto certificates on completion',
+      'Student, batch & instructor management',
+    ],
+    cta: 'Schedule Demo',
+    category: 'Education',
+    filterKey: 'Education',
+    price: 'Contact for Pricing',
+    priceType: 'contact',
+  },
   {
     id: 'gst-reconciliation',
     href: '/gst-ai-agent',
@@ -273,7 +366,7 @@ const products: Product[] = [
   },
 ];
 
-const FILTER_TABS = ['All', 'Finance', 'AI Agents', 'Marketing', 'eCommerce', 'Education', 'Design'];
+const FILTER_TABS = ['All', 'HR', 'Healthcare', 'Finance', 'Education', 'AI Agents', 'Marketing', 'eCommerce', 'Design'];
 
 /* Badge styles for light backgrounds */
 const BADGE_STYLES: Record<BadgeVariant, { bg: string; border: string; color: string }> = {
