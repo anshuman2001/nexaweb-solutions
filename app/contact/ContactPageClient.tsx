@@ -10,8 +10,9 @@ const MUTED = '#64748b';
 const BORDER = '#e2e8f0';
 
 const services = [
-  'Customer Support Agent', 'WhatsApp Business Agent', 'Sales & Lead Agent',
-  'Meeting AI Agent', 'eCommerce Shopping Agent', 'Email Marketing Agent',
+  'HRMS', 'Hospital SaaS', 'Billing Software', 'LMS',
+  'Customer Support Agent', 'WhatsApp Business Agent',
+  'Meeting AI Agent', 'eCommerce Shopping Agent',
   'Content Writing Agent', 'Industry Specific Agent', 'eCommerce Website',
   'Business Website', 'Landing Page', 'Portfolio Website', 'Website + AI Agent Bundle', 'Other',
 ];
