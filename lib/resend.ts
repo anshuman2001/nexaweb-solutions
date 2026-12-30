@@ -2,8 +2,10 @@ import { Resend } from 'resend';
 
 export const resend = new Resend(process.env.RESEND_API_KEY);
 
-export const FROM_EMAIL = 'DigiAgentix <onboarding@resend.dev>';
-export const OWNER_EMAIL = 'info.digiagentix@gmail.com';
+// Set RESEND_FROM_EMAIL in Vercel (e.g. "DigiAgentix <noreply@digiagentix.com>")
+// once your domain is verified in Resend. Falls back to Resend's test sender.
+export const FROM_EMAIL = process.env.RESEND_FROM_EMAIL || 'DigiAgentix <onboarding@resend.dev>';
+export const OWNER_EMAIL = process.env.RESEND_OWNER_EMAIL || 'info.digiagentix@gmail.com';
 
 export async function sendContactNotification(data: {
   name: string;
@@ -13,6 +15,12 @@ export async function sendContactNotification(data: {
   budget?: string;
   message: string;
 }) {
+  if (!process.env.RESEND_API_KEY) {
+    console.error('Email NOT sent: RESEND_API_KEY is not set in environment.');
+    return { success: false, error: 'RESEND_API_KEY missing' };
+  }
+
+  // Owner notification (most important) — sent independently
   try {
     await resend.emails.send({
       from: FROM_EMAIL,
@@ -35,7 +43,12 @@ export async function sendContactNotification(data: {
         </div>
       `,
     });
+  } catch (error) {
+    console.error('Owner notification email failed:', error);
+  }
 
+  // Visitor confirmation — best-effort (needs a verified domain sender to reach arbitrary addresses)
+  try {
     await resend.emails.send({
       from: FROM_EMAIL,
       to: data.email,
@@ -53,10 +66,9 @@ export async function sendContactNotification(data: {
         </div>
       `,
     });
-
-    return { success: true };
   } catch (error) {
-    console.error('Email error:', error);
-    return { success: false, error };
+    console.error('Visitor confirmation email failed (verify your domain in Resend):', error);
   }
+
+  return { success: true };
 }
