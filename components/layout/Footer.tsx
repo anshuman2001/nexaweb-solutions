@@ -175,7 +175,7 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="border-t border-white/10 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-sm text-gray-500">© 2026 DigiAgentix. All rights reserved.</p>
+          <p className="text-sm text-gray-500">© 2027 DigiAgentix. All Rights Reserved.</p>
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs text-gray-400">
             Made with care in India 🇮🇳
           </span>

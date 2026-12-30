@@ -374,6 +374,38 @@ export function IndustriesSection() {
 ═══════════════════════════════════════════════ */
 const products = [
   {
+    title: 'HRMS',
+    nameTag: 'HR & Payroll Management',
+    category: 'HR & Workforce · SaaS',
+    desc: 'All-in-one platform to manage employees, attendance, leaves, payroll, and performance — with automated payslips and PF/ESI/TDS compliance.',
+    href: '/hrms',
+    badge: 'New',
+  },
+  {
+    title: 'Hospital SaaS',
+    nameTag: 'Hospital & Clinic Management',
+    category: 'Healthcare · SaaS',
+    desc: 'Complete cloud platform for hospitals and clinics — OPD/IPD, appointments, EMR, pharmacy, lab, and billing in one secure system.',
+    href: '/hospital-saas',
+    badge: 'New',
+  },
+  {
+    title: 'Billing Software',
+    nameTag: 'GST Billing & Invoicing',
+    category: 'Finance & Billing · SaaS',
+    desc: 'Create GST-compliant invoices, manage inventory, track payments, and generate financial reports — built for Indian businesses.',
+    href: '/billing-software',
+    badge: 'New',
+  },
+  {
+    title: 'LMS',
+    nameTag: 'Learning Management System',
+    category: 'Education · SaaS',
+    desc: 'Deliver online courses, run live classes and assessments, track learner progress, and issue certificates for institutes and teams.',
+    href: '/lms',
+    badge: 'New',
+  },
+  {
     title: 'AI Agents Suite',
     nameTag: 'Intelligent Automation Platform',
     category: 'Cross-Industry · AI & Automation',
