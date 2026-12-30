@@ -114,7 +114,7 @@ const jsonLd = {
       contactPoint: {
         '@type': 'ContactPoint',
         contactType: 'customer support',
-        email: 'info@digiagentix.com',
+        email: 'info.digiagentix@gmail.com',
         availableLanguage: ['English', 'Hindi'],
       },
       sameAs: [

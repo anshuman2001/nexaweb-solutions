@@ -697,7 +697,7 @@ export function EnterpriseContactSection() {
 
           <div style={{ display: 'flex', gap: 32, justifyContent: 'center', flexWrap: 'wrap' }}>
             {[
-              { icon: Mail,  text: 'info.nexawebsolution@gmail.com' },
+              { icon: Mail,  text: 'info.digiagentix@gmail.com' },
               { icon: MapPin, text: 'Noida, Uttar Pradesh, India' },
             ].map(({ icon: Icon, text }) => (
               <div key={text} style={{ display: 'flex', alignItems: 'center', gap: 8 }}>

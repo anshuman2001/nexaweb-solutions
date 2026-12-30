@@ -6,7 +6,7 @@ const siteUrl = 'https://digiagentix.com';
 
 export const metadata: Metadata = {
   title: 'Contact DigiAgentix — Get Free AI Agent Demo | Noida, India',
-  description: 'Contact DigiAgentix for AI agents and web design. Based in Noida, UP. Email: info.nexawebsolution@gmail.com. We reply within 2 hours.',
+  description: 'Contact DigiAgentix for AI agents and web design. Based in Noida, UP. Email: info.digiagentix@gmail.com. We reply within 2 hours.',
   keywords: [
     'contact DigiAgentix', 'AI agent demo India', 'free chatbot demo',
     'web design consultation India', 'AI agent Noida', 'web design Noida',
@@ -32,7 +32,7 @@ const contactPageSchema = {
   mainEntity: {
     '@type': 'ProfessionalService',
     name: 'DigiAgentix',
-    email: 'info.nexawebsolution@gmail.com',
+    email: 'info.digiagentix@gmail.com',
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'Noida',
