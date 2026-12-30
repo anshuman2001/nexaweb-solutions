@@ -549,7 +549,7 @@ export default function AICallingAgentPage() {
             </div>
             <span className="font-bold text-white text-sm">DigiAgentix</span>
           </Link>
-          <p className="text-xs text-gray-500 text-center">© 2026 DigiAgentix. AI Calling Agent | info.digiagentix@gmail.com</p>
+          <p className="text-xs text-gray-500 text-center">© 2027 DigiAgentix. AI Calling Agent | info.digiagentix@gmail.com</p>
           <div className="flex gap-4 text-xs text-gray-500">
             <Link href="/privacy" className="hover:text-gray-300">Privacy</Link>
             <Link href="/terms" className="hover:text-gray-300">Terms</Link>
